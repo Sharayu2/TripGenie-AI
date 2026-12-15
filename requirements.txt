@@ -1,0 +1,15 @@
+
+streamlit
+crewai
+crewai-tools[mcp]
+langchain
+langchain-openai
+langchain-chroma
+chromadb
+openai
+python-dotenv
+pydantic==2.12.5
+mcp
+langchain-community
+langchain-text-splitters
+pypdf
